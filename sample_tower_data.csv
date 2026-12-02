@@ -1,0 +1,13 @@
+Tower_ID,Tower_Name,Latitude,Longitude,City,Region
+TWR001,Times Square,40.758,-73.9855,New York,NY
+TWR002,Central Park,40.7812,-73.9665,New York,NY
+TWR003,Brooklyn Bridge,40.7061,-73.9969,Brooklyn,NY
+TWR004,JFK Airport,40.6413,-73.7781,Queens,NY
+TWR005,Harlem,40.8116,-73.9465,New York,NY
+TWR006,Queens Center,40.7282,-73.7949,Queens,NY
+TWR007,Staten Island,40.5795,-74.1502,Staten Island,NY
+TWR008,Yankee Stadium,40.8296,-73.9262,Bronx,NY
+TWR009,Lower Manhattan,40.7128,-74.006,New York,NY
+TWR010,LaGuardia Airport,40.7769,-73.874,Queens,NY
+TWR011,Newark Downtown,40.7357,-74.1724,Newark,NJ
+TWR012,Jersey City,40.7178,-74.0431,Jersey City,NJ
